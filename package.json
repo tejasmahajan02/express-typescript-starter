@@ -1,0 +1,32 @@
+{
+  "name": "express-typescript-starter",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build" : "tsc",
+    "start": "node dist/index.js",
+    "dev": "concurrently \"tsc --watch\" \"nodemon\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tejasmahajan02/express-typescript-starter.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/tejasmahajan02/express-typescript-starter/issues"
+  },
+  "homepage": "https://github.com/tejasmahajan02/express-typescript-starter#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.11",
+    "nodemon": "^3.1.14",
+    "typescript": "^7.0.2"
+  }
+}
